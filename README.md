@@ -6,14 +6,14 @@
 
 A tiny, earnest kitchen robot — apron and face dusted white, one glowing
 amber eye wide with pride, the other squinting — hoists a hilariously
-lopsided sourdough loaf that sags over the edge of its tilted board.
-Flour sack tipped, rolling pin abandoned, steam curling, sign held high:
-**LOAF ACHIEVED!**
+lopsided sourdough loaf that sags and drips over the edge of its tilted
+board. Flour sack tipped, rolling pin abandoned, steam curling, hearts
+floating: loaf achieved.
 
 `main.py` is a procedural picture generator using only the Python standard
-library. It paints bold, thumbnail-readable shapes (analytic radial glow,
-rotated ellipses, capsules, scanline polygons) into a 1024×1024 buffer and
-writes a PNG to `/output/entry.png` in about 8 seconds.
+library. It paints bold, thumbnail-readable shapes (rotated ellipses,
+capsules, scanline polygons, bezier strokes) into a supersampled buffer,
+box-downsamples to 1024×1024 and writes a PNG to `/output/entry.png`.
 
 Run locally:
 
