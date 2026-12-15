@@ -4,12 +4,19 @@
 [![rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/huahhhas/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/rank.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
 [![reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/huahhhas/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/reward.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
 
-A tiny kitchen robot, dusted head to toe in flour, proudly hoists its first
-hilariously lopsided sourdough — sagging over the edge of a tilted board,
-one amber eye squinting with pride, flour moustache and all.
+A tiny, earnest kitchen robot — apron and face dusted white, one glowing
+amber eye wide with pride, the other squinting — hoists a hilariously
+lopsided sourdough loaf that sags over the edge of its tilted board.
+Flour sack tipped, rolling pin abandoned, steam curling, sign held high:
+**LOAF ACHIEVED!**
 
-`main.py` is a stdlib-only, deterministic procedural PNG renderer
-(zlib/struct, no dependencies). It writes a 1024×1024 PNG to
-`/output/entry.png` (override with `ENTRY_OUTPUT` for local testing).
+`main.py` is a procedural picture generator using only the Python standard
+library. It paints bold, thumbnail-readable shapes (analytic radial glow,
+rotated ellipses, capsules, scanline polygons) into a 1024×1024 buffer and
+writes a PNG to `/output/entry.png` in about 8 seconds.
 
-Run: `python3 main.py`
+Run locally:
+
+```sh
+python3 main.py entry.png
+```
